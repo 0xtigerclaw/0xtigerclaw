@@ -18,6 +18,7 @@
 </p>
 
 <p align="center">
+  <a href="https://0xtigerclaw.github.io/skybench/">SkyBench</a> ·
   <a href="https://github.com/0xtigerclaw/ai-native-investment-house">AI-Native Investment House</a> ·
   <a href="https://github.com/0xtigerclaw/war_loops">War Loops</a> ·
   <a href="https://github.com/0xtigerclaw/clawdbot-the-endgame">Clawdbot</a> ·
@@ -78,6 +79,7 @@ The working map is a five-layer AI stack:
 
 | Project | What it is | Status |
 | --- | --- | --- |
+| [`skybench`](https://github.com/0xtigerclaw/skybench) | Open-source benchmark for OpenAI Skydive and its alternatives. Agents read a fictional CV, fill out a 15-field job application and leave unknown answers blank. Compare accuracy, speed and cost per correct form on the [macOS and Linux leaderboard](https://0xtigerclaw.github.io/skybench/#leaderboard) or [test a new agent](https://github.com/0xtigerclaw/skybench/blob/main/CONTRIBUTING.md). | 🟢 Active |
 | [`parameter-golf`](https://github.com/0xtigerclaw/parameter-golf) | OpenAI Parameter Golf experiments for parameter-constrained language modeling, ablations, and efficient architecture tradeoffs | 🟢 Active |
 | [`inference_economics`](https://github.com/0xtigerclaw/inference_economics) | Frontier Cluster Lab: interactive learning interface for decode latency, batching, KV cache, topology, utilization, and cost-aware AI serving | 🟢 Active |
 | [`token-index-global`](https://github.com/0xtigerclaw/token-index-global) | Sourced editorial model of coding-assistant inference spend across countries using model pricing, electricity, and price-level proxies | 🟢 Active |
